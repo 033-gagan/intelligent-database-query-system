@@ -20,7 +20,11 @@ flowchart TB
     Backend <--> Gemini
 ```
 
+
+
 See [docs/architecture.md](docs/architecture.md) and [docs/adr/](docs/adr/) for the full architecture breakdown, Architecture Decision Records, trade-offs, and known limitations.
+##Architecture Diagram
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/033-gagan/intelligent-database-query-system?utm_source=readme&utm_medium=badge)
 
 ### Key Capabilities
 - **Document Management & Versioning**: Multi-PDF upload (`POST /api/documents/upload`), real-time processing status (`pending` → `processing` → `ready`/`failed`, keeping `retrying_*` visible during transient retries), document deletion, and atomic version updates (`POST /api/documents/{id}/versions`) without reprocessing other documents.
@@ -77,6 +81,7 @@ Services started:
 <[Demo video link](https://drive.google.com/file/d/1oIxmyYADi-JVz5AY4fseMhJMO_9d7tWa/view?usp=sharing)>
 
 ---
+
 
 ## Key Technical Decisions
 

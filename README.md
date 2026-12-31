@@ -1,4 +1,4 @@
-# Klarixa — Intelligent Document Query System
+#  Intelligent Document Query System
 
 A multi-tenant, production-oriented **Intelligent Document Query System** that enables users to upload multiple PDFs containing paragraphs, tables, and footnotes, manage document revisions incrementally, and ask contextual natural-language questions with verifiable page-level citations and deterministic numerical reasoning.
 
